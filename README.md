@@ -15,6 +15,7 @@ Seven prompts, about 25 seconds each, rarer correct answers score more.
 | [Outlier by Clipsie](https://clipsie.app/play/) | Same format; not related to the OUTLIER word game | Free past puzzles |
 | [Boreen](https://boreen.ie/) | Irish-made; US edition with miles | Past journeys need a sign-in |
 | [Quizzara](https://quizzara.com/) | Deep-sea theme, preset rarity tiers | Endless mode |
+| [Rivallion](https://www.rivallion.com/) | Every prompt is about Marvel Rivals heroes, costumes, abilities or maps; rarity tiers are set before the day starts | Free archive and unlimited mode |
 
 ## Same idea, different rules
 
